@@ -1,9 +1,6 @@
----
-title: Concepts
-intro: Concepts used in ABR in more detail.
-versions:
-    abr: "<=1.9.0"
----
+# Concepts
+
+Concepts used in ABR in more detail.
 
 ## Overview
 
@@ -11,4 +8,4 @@ This section contains detailed explanations of key concepts used in AudioBookReq
 
 ## Environment Variables
 
-For a complete list of environment variables that can be configured, see [Environment Variables](./Environment-Variables).
+For a complete list of environment variables that can be configured, see [Environment Variables](/concepts/Environment-Variables).

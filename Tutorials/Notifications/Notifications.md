@@ -1,9 +1,6 @@
----
-title: Notifications
-intro: How to send notifications.
-versions:
-    abr: "<=1.9.0"
----
+# Notifications
+
+How to send notifications.
 
 Notifications allow you to send a POST request/webhook wherever you want. ABR
 works with all major notification systems like apprise, gotify, ntfy, and

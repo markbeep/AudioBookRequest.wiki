@@ -1,9 +1,6 @@
----
-title: API
-intro: How to use the AudioBookRequest API
-versions:
-    abr: "<=1.9.0"
----
+# API
+
+How to use the AudioBookRequest API
 
 ## Overview
 
@@ -46,4 +43,4 @@ For a SwaggerUI documentation with interactive testing capabilities:
 
 ## Endpoints
 
-- [Indexers](./Indexers) - Access and update indexer configurations
+- [Indexers](/Tutorials/API/Indexers) - Access and update indexer configurations

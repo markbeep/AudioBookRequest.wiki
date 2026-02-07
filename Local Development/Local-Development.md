@@ -1,9 +1,6 @@
----
-title: Local Development
-intro: How to set up the project for local development.
-versions:
-    abr: "<=1.9.0"
----
+# Local Development
+
+How to set up the project for local development.
 
 **NOTE**: If you use VSCode or Zed, you can also open up the project with the given dev container settings and then follow the instructions below to get everything set up correctly.
 

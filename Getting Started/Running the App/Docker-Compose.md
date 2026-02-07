@@ -1,11 +1,8 @@
----
-title: Docker Compose
-intro: How to get started using Docker-Compose.
-versions:
-    abr: "<=1.9.0"
----
+# Docker Compose
 
-Docker-compose works the similar way as [Docker](./Docker).
+How to get started using Docker-Compose.
+
+Docker-compose works the similar way as [Docker](/Getting-Started/Running-the-App/Docker).
 
 The basic docker compose file is as follows:
 

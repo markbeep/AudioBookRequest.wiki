@@ -1,9 +1,6 @@
----
-title: Docker
-intro: How to get started using Docker.
-versions:
-    abr: "<=1.9.0"
----
+# Docker
+
+How to get started using Docker.
 
 If you prefer to run the app manually with docker, you can simply run the
 following command:

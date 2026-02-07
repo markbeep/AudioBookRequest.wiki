@@ -1,16 +1,13 @@
----
-title: Bare Metal
-intro: How to get started **without** Docker.
-versions:
-    abr: "<=1.9.0"
----
+# Bare Metal
+
+How to get started **without** Docker.
 
 > **Warning:** The bare metal approach should only be the last option. Try to get it working with Docker or get support on the Discord server before trying to set ABR up for a bare metal deployment.
 >
 > There are no guarantees that if one version works locally that it won't suddenly break in the next because of a new dependency, new file structure or something else.
 
 To run ABR locally without Docker, the same steps as for the
-[local development](../../local-development/Local-Development) have to be followed. First, follow
+[local development](/Local-Development/Local-Development) have to be followed. First, follow
 the instructions to get local development working.
 
 Once local development works, there are a few adjustments that have to be made

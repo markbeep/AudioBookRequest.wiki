@@ -1,9 +1,6 @@
----
-title: OpenID Connect with Authentik
-intro: Setting up OIDC login
-versions:
-    abr: "<=1.9.0"
----
+# OpenID Connect with Authentik
+
+Setting up OIDC login
 
 OIDC allows you to use the same login across multiple apps. This guide will show
 you how to set up OIDC with Authentik, but the concepts are the same or similar
@@ -78,4 +75,4 @@ The letter case does not matter.
 
 ## Other Providers
 
-- [Authelia](./authelia/OpenID-Connect-With-Authelia) - Setup with Authelia
+- [Authelia](/Tutorials/OIDC/authelia/OpenID-Connect-With-Authelia) - Setup with Authelia

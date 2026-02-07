@@ -1,9 +1,6 @@
----
-title: Kubernetes
-intro: How to get started using Kubernetes.
-versions:
-    abr: "<=1.9.0"
----
+# Kubernetes
+
+How to get started using Kubernetes.
 
 Here's an example for a kubernetes deployment file you'd use:
 

@@ -1,11 +1,8 @@
----
-title: OpenID Connect with Authelia
-intro: Setting up OIDC login with Authelia
-versions:
-    abr: "<=1.9.0"
----
+# OpenID Connect with Authelia
 
-Fundamentally it should be similar to how [Authentik](../OpenID-Connect-With-Authentik) is setup. This page just shows an example config you can use.
+Setting up OIDC login with Authelia
+
+Fundamentally it should be similar to how [Authentik](/Tutorials/OIDC/OpenID-Connect-With-Authentik) is setup. This page just shows an example config you can use.
 
 There's a relevant [Authelia Github Issue](https://github.com/markbeep/AudioBookRequest/issues/150#issuecomment-3694691554) for a little more information.
 

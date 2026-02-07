@@ -1,9 +1,6 @@
----
-title: First Login
-intro: Logging in the first time
-versions:
-    abr: "<=1.9.0"
----
+# First Login
+
+Logging in the first time
 
 Once you get AudioBookRequest running, you'll be greeted with an initialization
 page when you visit the website.
@@ -28,7 +25,7 @@ types on this page:
 > **OpenID Connect:** AudioBookRequest supports logging in with
 > OpenID Connect. You'll have to first select one of the login-types above to be
 > able to adjust the OIDC settings. Head to the
-> [OIDC Tutorial](../../tutorials/oidc/OpenID-Connect-With-Authentik) for more info.
+> [OIDC Tutorial](/Tutorials/OIDC/OpenID-Connect-With-Authentik) for more info.
 
 > **Warning:** Even if you intend to turn off all
 > authentication or want to later use OIDC, you should take note of the

@@ -1,9 +1,6 @@
----
-title: Getting Started
-intro: What does your user need to know to try your project?
-versions:
-    abr: "<=1.9.0"
----
+# Getting Started
+
+What does your user need to know to try your project?
 
 ## Prerequisites
 
@@ -14,4 +11,4 @@ local development, as a lot of things can change from version to version.
 
 ## Setup
 
-Head to [Running the app](./running-the-app/Running-The-App) for instructions on how to run ABR.
+Head to [Running the app](/Getting-Started/Running-the-App/Running-The-App) for instructions on how to run ABR.

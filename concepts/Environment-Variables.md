@@ -1,9 +1,6 @@
----
-title: Environment Variables
-intro: List of the environment variables that can be set.
-versions:
-    abr: "<=1.9.0"
----
+# Environment Variables
+
+List of the environment variables that can be set.
 
 | ENV                           | Description                                                                                                                                                                                                                                                  | Default          |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- |

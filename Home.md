@@ -1,9 +1,6 @@
----
-title: Documentation
-intro: Welcome to the documentation for AudioBookRequest.
-versions:
-    abr: "<=1.9.0"
----
+# Documentation
+
+Welcome to the documentation for AudioBookRequest.
 
 ## What is it?
 
@@ -37,5 +34,5 @@ include:
 
 Head on over to the following sections to learn more about AudioBookRequest:
 
-- [Getting Started](./docs/getting-started/): Get started with AudioBookRequest
-- [Notifications](./docs/tutorials/notifications/): Check out some example code!
+- [Getting Started](/Getting-Started/Getting-Started): Get started with AudioBookRequest
+- [Notifications](/Tutorials/Notifications/Notifications): Check out some example code!

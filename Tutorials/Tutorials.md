@@ -1,9 +1,6 @@
----
-title: Tutorials
-intro: Tutorials about how to setup certain features with more detail.
-versions:
-    abr: "<=1.9.0"
----
+# Tutorials
+
+Tutorials about how to setup certain features with more detail.
 
 ## Overview
 
@@ -11,7 +8,7 @@ This section contains step-by-step tutorials for configuring various features in
 
 ## Available Tutorials
 
-- [Notifications](./notifications/Notifications) - Learn how to send notifications using apprise, gotify, ntfy, and discord
-- [OpenID Connect](./oidc/OpenID-Connect-With-Authentik) - Set up OIDC login with Authentik
-- [Update Indexer Configuration from File](./Indexer-From-File) - Configure indexers using a JSON file
-- [API](./api/API) - Working with the AudioBookRequest API
+- [Notifications](/Tutorials/Notifications/Notifications) - Learn how to send notifications using apprise, gotify, ntfy, and discord
+- [OpenID Connect](/Tutorials/OIDC/OpenID-Connect-With-Authentik) - Set up OIDC login with Authentik
+- [Update Indexer Configuration from File](/Tutorials/Indexer-From-File) - Configure indexers using a JSON file
+- [API](/Tutorials/API/API) - Working with the AudioBookRequest API
