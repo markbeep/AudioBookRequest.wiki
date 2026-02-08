@@ -2,7 +2,7 @@
 
 Setting up OIDC login with Authelia
 
-Fundamentally it should be similar to how [Authentik](/OpenID-Connect-With-Authentik) is setup. This page just shows an example config you can use.
+Fundamentally it should be similar to how [Authentik](OpenID-Connect-With-Authentik) is setup. This page just shows an example config you can use.
 
 There's a relevant [Authelia Github Issue](https://github.com/markbeep/AudioBookRequest/issues/150#issuecomment-3694691554) for a little more information.
 
@@ -42,4 +42,4 @@ token_endpoint_auth_method: 'client_secret_post'
 
 Here's an example configuration on ABR in the Security settings:
 
-![Authelia ABR](/images/authelia.png)
+![Authelia ABR](images/authelia.png)

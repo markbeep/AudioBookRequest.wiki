@@ -11,4 +11,4 @@ local development, as a lot of things can change from version to version.
 
 ## Setup
 
-Head to [Running the app](/Getting-Started/Running-the-App/Running-The-App) for instructions on how to run ABR.
+Head to [Running the app](Running-The-App) for instructions on how to run ABR.

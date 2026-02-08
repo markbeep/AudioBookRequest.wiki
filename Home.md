@@ -21,18 +21,17 @@ include:
 
 - **What is it not good for?**: AudioBookRequest is **not** a full replacement
   for Readarr, nor is that the plan. Readarr does a lot of things, but it is
-  also currently in a very messy state development-wise. ABR does not currently
+  also currently in a very messy state development-wise. ABR does not
   keep track of your library, while automatically downloading new releases and
   trying to upgrade the quality of already existing audiobooks. These are
-  features that are less relevant with audiobooks.
-
-- **What is it _not yet_ good for?**: AudioBookRequest is currently unable to
-  move any downloads, add metadata to files, or rename files according to some
-  structure.
+  features that are less relevant with audiobooks. It also does not handle
+  moving any downloads, add metadata to files, or rename files according to some
+  structure. The idea is to optionally add another script/app along-side it if that
+  feature is desired.
 
 ## Where should I go next?
 
 Head on over to the following sections to learn more about AudioBookRequest:
 
-- [Getting Started](/Getting-Started): Get started with AudioBookRequest
-- [Notifications](/Notifications): Check out some example code!
+- [Getting Started](Getting-Started): Get started with AudioBookRequest
+- [Notifications](Notifications): Check out some example code!

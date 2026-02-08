@@ -7,7 +7,7 @@ There are two main endpoints to work with indexers:
 - A `PATCH` to update indexer settings.
 - A `GET` to get all the available configuration settings for the indexers.
 
-Head to the main [API Docs](/API) to see how you can access the SwaggerUI
+Head to the main [API Docs](API) to see how you can access the SwaggerUI
 and more easily test the endpoints.
 
 ## Getting the Indexer Configurations

@@ -14,7 +14,7 @@ notification systems:
 For apprise you'll want to have the title in `"title"` and the message body in
 `"body"`.
 
-![Apprise](/images/apprise.png)
+![Apprise](images/apprise.png)
 
 ## Gotify
 
@@ -22,14 +22,14 @@ For gotify you'll want to have the title in `"title"` and the message body in
 `"message"`. Gotify also requires you to pass in your authorization token in the
 header.
 
-![Gotify](/images/gotify.png)
+![Gotify](images/gotify.png)
 
 ## Ntfy
 
 Ntfy does not differentiate between title and body. You'll want to select the
 `text` body type and then add your message.
 
-![ntfy](/images/ntfy.png)
+![ntfy](images/ntfy.png)
 
 ## Discord
 
@@ -42,6 +42,6 @@ one of the following pages:
 - https://message.style/app/editor (Copy the JSON code)
 - https://discohook.app (`Options>JSON Editor` to export)
 
-![Discord](/images/discord.png)
+![Discord](images/discord.png)
 
 **Tip:** Using the `Extra Data` field in the `Settings>Users` tab, you can add the Discord user ID as extra data. Then you can make notifications ping the given user by adding `<@{eventUserExtraData}>` to the notification message.

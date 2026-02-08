@@ -7,7 +7,7 @@ Update indexer configuration options using a file
 You can set up a JSON file that will be used to populate the indexer
 configuration options. This can be useful if you have a value that needs to
 constantly change, but you don't want to have to work with the
-[ABR API](/API).
+[ABR API](API).
 
 ## How to set up file configuration
 

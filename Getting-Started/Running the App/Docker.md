@@ -16,7 +16,8 @@ The above command might break on Windows. Instead, use
 `${PWD}\config:/config ...` in PowerShell or `%cd%\config:/config ...` in
 Windows Command Prompt.
 
-> **Versions:** The `:1` at the end denotes the image version.
+> [!NOTE]
+> The `:1` at the end denotes the image version.
 > Check [dockerhub](https://hub.docker.com/r/markbeep/audiobookrequest/tags) for
 > any other versions you can use instead.
 >

@@ -2,7 +2,8 @@
 
 How to set up the project for local development.
 
-**NOTE**: If you use VSCode or Zed, you can also open up the project with the given dev container settings and then follow the instructions below to get everything set up correctly.
+> [!NOTE]
+> If you use VSCode or Zed, you can also open up the project with the given dev container settings and then follow the instructions below to get everything set up correctly.
 
 Alternatively, you can also use [mise](https://mise.jdx.dev/) to get the correct tools locally.
 

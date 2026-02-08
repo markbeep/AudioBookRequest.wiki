@@ -13,7 +13,7 @@ for other providers.
 
 2.  You then want to create an OAuth2/OpenID Provider:
 
-    ![Authentik OIDC](/images/authentik-oidc.png)
+    ![Authentik OIDC](images/authentik-oidc.png)
 
 3.  Configure the settings as preferred. The important two values are the
     `Client ID` and `Client Secret`. Take note of those. You should also set the
@@ -21,9 +21,10 @@ for other providers.
     login. This has to be the domain of your ABR instance with `/auth/oidc`
     appended.
 
-    ![Authentik Provider](/images/authentik-provider.png)
+    ![Authentik Provider](images/authentik-provider.png)
 
-    > **Warning:** Make sure you correctly set `http` or `https` in the redirect URL. This depends on how you access AudioBookRequest.
+> [!WARNING]
+> Make sure you correctly set `http` or `https` in the redirect URL. This depends on how you access AudioBookRequest.
 
 4.  Set the scopes that ABR can get access to. You should always allow for the
     `openid` scope. Any other scopes are optional. You'll have to check with
@@ -31,7 +32,7 @@ for other providers.
     name/username and groups. "Subject mode" is a unique identifier for the
     user. This can be used as the username on ABR.
 
-    ![Authentik Scopes](/images/authentik-scopes.png)
+    ![Authentik Scopes](images/authentik-scopes.png)
 
 5.  Assign your newly created provider to the ABR application.
 
@@ -53,8 +54,9 @@ for other providers.
    username for the user. `sub` is always available, but you might prefere to
    use `email` or `username` (with the correctly added scope).
 6. Depending on what you used above for the redirect URL, set `http` or `https`.
-   
-   > **Warning:** `http/s` has to match-up with what protocol your redirect-url uses. Providers _will_ reject logins if this does not match up.
+
+> [!WARNING]
+> `http/s` has to match-up with what protocol your redirect-url uses. Providers _will_ reject logins if this does not match up.
 
 7. _Optional_: The "OIDC Logout URL" is where you're redirected if you select to
    log out in ABR. OIDC Providers allow you to invalidate the session on this
@@ -71,8 +73,5 @@ provide a single string or list of strings.
 The groups have to be named exactly one of `untrusted`, `trusted`, or `admin`.
 The letter case does not matter.
 
-> **Note:** For Authentik, the group claim name is `groups` and requires the `profile` scope. If you assign a user to a group named `trusted`, that user will receive the `Trusted` role once they login to AudioBookRequest.
-
-## Other Providers
-
-- [Authelia](/OpenID-Connect-With-Authelia) - Setup with Authelia
+> [!NOTE]
+> For Authentik, the group claim name is `groups` and requires the `profile` scope. If you assign a user to a group named `trusted`, that user will receive the `Trusted` role once they login to AudioBookRequest.

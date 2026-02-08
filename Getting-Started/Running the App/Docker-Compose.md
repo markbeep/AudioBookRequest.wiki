@@ -2,7 +2,7 @@
 
 How to get started using Docker-Compose.
 
-Docker-compose works the similar way as [Docker](/Getting-Started/Running-the-App/Docker).
+Docker-compose works the similar way as [Docker](Running-the-App/Docker).
 
 The basic docker compose file is as follows:
 

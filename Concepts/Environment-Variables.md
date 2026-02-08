@@ -23,4 +23,5 @@ List of the environment variables that can be set.
 | `ABR_DB__POSTGRES_PASSWORD`   | Password of the postgres database.                                                                                                                                                                                                                           | password         |
 | `ABR_DB__POSTGRES_SSL_MODE`   | [SSL mode](https://www.postgresql.org/docs/18/libpq-connect.html#LIBPQ-CONNECT-SSLMODE) to use for the postgres instance.                                                                                                                                    | prefer           |
 
-> **Note:** There are two underscores (`__`) between the first and second part of each environment variable like between `ABR_APP` and `PORT`.
+> [!NOTE]
+> There are two underscores (`__`) between the first and second part of each environment variable like between `ABR_APP` and `PORT`.
