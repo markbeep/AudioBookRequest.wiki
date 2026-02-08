@@ -5,7 +5,7 @@ Logging in the first time
 Once you get AudioBookRequest running, you'll be greeted with an initialization
 page when you visit the website.
 
-![Login Page](login.png)
+![Login Page](/images/login.png)
 
 On this page you have to set the type of login you want to use for the app and
 then create the login details for the root admin. You can choose from 3 login
@@ -25,7 +25,7 @@ types on this page:
 > **OpenID Connect:** AudioBookRequest supports logging in with
 > OpenID Connect. You'll have to first select one of the login-types above to be
 > able to adjust the OIDC settings. Head to the
-> [OIDC Tutorial](/Tutorials/OIDC/OpenID-Connect-With-Authentik) for more info.
+> [OIDC Tutorial](/OpenID-Connect-With-Authentik) for more info.
 
 > **Warning:** Even if you intend to turn off all
 > authentication or want to later use OIDC, you should take note of the

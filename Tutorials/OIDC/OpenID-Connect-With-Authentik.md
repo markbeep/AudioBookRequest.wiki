@@ -13,7 +13,7 @@ for other providers.
 
 2.  You then want to create an OAuth2/OpenID Provider:
 
-    ![Authentik OIDC](authentik-oidc.png)
+    ![Authentik OIDC](/images/authentik-oidc.png)
 
 3.  Configure the settings as preferred. The important two values are the
     `Client ID` and `Client Secret`. Take note of those. You should also set the
@@ -21,7 +21,7 @@ for other providers.
     login. This has to be the domain of your ABR instance with `/auth/oidc`
     appended.
 
-    ![Authentik Provider](authentik-provider.png)
+    ![Authentik Provider](/images/authentik-provider.png)
 
     > **Warning:** Make sure you correctly set `http` or `https` in the redirect URL. This depends on how you access AudioBookRequest.
 
@@ -31,7 +31,7 @@ for other providers.
     name/username and groups. "Subject mode" is a unique identifier for the
     user. This can be used as the username on ABR.
 
-    ![Authentik Scopes](authentik-scopes.png)
+    ![Authentik Scopes](/images/authentik-scopes.png)
 
 5.  Assign your newly created provider to the ABR application.
 
@@ -75,4 +75,4 @@ The letter case does not matter.
 
 ## Other Providers
 
-- [Authelia](/Tutorials/OIDC/authelia/OpenID-Connect-With-Authelia) - Setup with Authelia
+- [Authelia](/OpenID-Connect-With-Authelia) - Setup with Authelia

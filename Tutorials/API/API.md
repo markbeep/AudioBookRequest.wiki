@@ -43,4 +43,4 @@ For a SwaggerUI documentation with interactive testing capabilities:
 
 ## Endpoints
 
-- [Indexers](/Tutorials/API/Indexers) - Access and update indexer configurations
+- [Indexers](/Indexers) - Access and update indexer configurations

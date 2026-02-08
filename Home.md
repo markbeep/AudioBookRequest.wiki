@@ -34,5 +34,5 @@ include:
 
 Head on over to the following sections to learn more about AudioBookRequest:
 
-- [Getting Started](/Getting-Started/Getting-Started): Get started with AudioBookRequest
-- [Notifications](/Tutorials/Notifications/Notifications): Check out some example code!
+- [Getting Started](/Getting-Started): Get started with AudioBookRequest
+- [Notifications](/Notifications): Check out some example code!
