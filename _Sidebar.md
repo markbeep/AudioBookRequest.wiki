@@ -3,6 +3,7 @@
 ## [Home](Home)
 
 ## [Getting Started](Getting-Started)
+
 - [Running the App](Running-The-App)
   - [Docker](Docker)
   - [Docker Compose](Docker-Compose)
@@ -10,9 +11,13 @@
   - [Bare Metal](Bare-Metal)
 - [First Login](First-Login/First-Login)
 
-## [Local Development](Local-Development)
+## [Concepts](Concepts)
+
+- [Environment Variables](Environment-Variables)
+- [Notification Values](Notification-Values)
 
 ## [Tutorials](Tutorials)
+
 - [API](API)
   - [Indexers](Indexers)
 - [Notifications](Notifications)
@@ -21,5 +26,4 @@
   - [OpenID Connect with Authelia](OpenID-Connect-With-Authelia)
 - [Indexer From File](Indexer-From-File)
 
-## [Concepts](Concepts)
-- [Environment Variables](Environment-Variables)
+## [Local Development](Local-Development)
